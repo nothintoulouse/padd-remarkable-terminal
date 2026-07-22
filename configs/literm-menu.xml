@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- PADD literm menu — deployed to /home/root/.config/literm/menu.xml.
+     The "→ remote" button now runs `sf` (on-demand connect) instead of the
+     old auto-dial launcher, matching the local-shell-by-default design. -->
+<userMenu>
+    <item>
+        <title>→ remote</title>
+        <command>sf\r</command>
+    </item>
+    <item>
+        <title>Ctrl-C</title>
+        <command>\x03</command>
+    </item>
+    <item>
+        <title>tmux: switch session</title>
+        <command>\x02s</command>
+    </item>
+</userMenu>

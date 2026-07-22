@@ -1,0 +1,24 @@
+# PADD Phase 8g — known HIDDEN-hotspot master (TEMPLATE — copy to the device, fill in).
+#
+# A non-beaconing SSID (an iPhone Personal Hotspot stops broadcasting when idle)
+# NEVER appears in the reMarkable scan list, so it must be saved with scan_ssid=1
+# to be found by a directed probe. The stock UI's "add hidden network" path is
+# flaky and the entry gets lost — forcing a manual re-type every time. setup.sh
+# step 5 keeps a pristine copy here and re-appends any block that has gone missing
+# from wpa_supplicant's live conf, so the device auto-connects without re-typing.
+#
+# DEPLOY (device-only — DO NOT commit the filled-in file; it holds the PSK):
+#   scp this to the device, rename to:  /home/root/padd/known-hotspots.conf
+#   put the REAL ssid/psk in it (match the iPhone's hotspot name byte-for-byte).
+#   The live conf it feeds is /home/root/.config/remarkable/wifi_networks.conf.
+#
+# Contains ONLY the hidden-hotspot block(s) — NOT your beaconing home network
+# (that one shows in the list fine and needs no scan_ssid).
+
+network={
+	ssid="YOUR_IPHONE_HOTSPOT_NAME"
+	scan_ssid=1
+	psk="YOUR_HOTSPOT_PASSWORD"
+	key_mgmt=WPA-PSK WPA-PSK-SHA256
+	priority=2
+}

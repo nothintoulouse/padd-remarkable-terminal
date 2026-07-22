@@ -1,0 +1,182 @@
+{
+ "1": {
+  "id": "jan-van-eyck-arnolfini-portrait-macrophotography",
+  "title": "The Arnolfini Portrait",
+  "artist": "Jan van Eyck",
+  "collection": "masters",
+  "native": "3840x5159",
+  "license": "Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:Jan_van_Eyck_-_Arnolfini_Portrait_-_Macrophotography.jpg"
+ },
+ "2": {
+  "id": "lamgods-open",
+  "title": "Ghent Altarpiece Adoration of the Mystic Lamb",
+  "artist": "Jan van Eyck",
+  "collection": "masters",
+  "native": "3840x2808",
+  "license": "Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:Lamgods_open.jpg"
+ },
+ "3": {
+  "id": "the-garden-of-earthly-delights-by-bosch-high-resolution",
+  "title": "The Garden of Earthly Delights",
+  "artist": "Hieronymus Bosch",
+  "collection": "masters",
+  "native": "3840x2186",
+  "license": "Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:The_Garden_of_Earthly_Delights_by_Bosch_High_Resolution.jpg"
+ },
+ "4": {
+  "id": "the-tower-of-babel-bruegel",
+  "title": "The Tower of Babel",
+  "artist": "Pieter Bruegel the Elder",
+  "collection": "masters",
+  "native": "3840x2866",
+  "license": "Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:The_Tower_of_Babel_%28Bruegel%29.jpg"
+ },
+ "5": {
+  "id": "pieter-bruegel-the-elder-hunters-in-the-snow-winter-google",
+  "title": "Hunters in the Snow",
+  "artist": "Pieter Bruegel the Elder",
+  "collection": "masters",
+  "native": "3840x2733",
+  "license": "Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:Pieter_Bruegel_the_Elder_-_Hunters_in_the_Snow_%28Winter%29_-_Google_Art_Project.jpg"
+ },
+ "6": {
+  "id": "the-triumph-of-death-by-pieter-bruegel-the-elder",
+  "title": "The Triumph of Death",
+  "artist": "Pieter Bruegel the Elder",
+  "collection": "masters",
+  "native": "2126x1517",
+  "license": "Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:The_Triumph_of_Death_by_Pieter_Bruegel_the_Elder.jpg"
+ },
+ "7": {
+  "id": "albrecht-d-rer-melencolia-i-google-art-project-427760",
+  "title": "Melencolia I",
+  "artist": "Albrecht Durer",
+  "collection": "masters",
+  "native": "3840x4885",
+  "license": "Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:Albrecht_D%C3%BCrer_-_Melencolia_I_-_Google_Art_Project_%28427760%29.jpg"
+ },
+ "8": {
+  "id": "albrecht-d-rer-hare-1502-google-art-project",
+  "title": "Young Hare",
+  "artist": "Albrecht Durer",
+  "collection": "masters",
+  "native": "3731x4123",
+  "license": "Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:Albrecht_D%C3%BCrer_-_Hare%2C_1502_-_Google_Art_Project.jpg"
+ },
+ "9": {
+  "id": "mona-lisa-by-leonardo-da-vinci-from-c2rmf",
+  "title": "Mona Lisa",
+  "artist": "Leonardo da Vinci",
+  "collection": "masters",
+  "native": "3840x5622",
+  "license": "Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:Mona_Lisa%2C_by_Leonardo_da_Vinci%2C_from_C2RMF.jpg"
+ },
+ "10": {
+  "id": "the-last-supper-leonardo-da-vinci-high-resolution-32x16",
+  "title": "The Last Supper",
+  "artist": "Leonardo da Vinci",
+  "collection": "masters",
+  "native": "3840x1920",
+  "license": "Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:The_Last_Supper_-_Leonardo_Da_Vinci_-_High_Resolution_32x16.jpg"
+ },
+ "11": {
+  "id": "vitruvian-man-by-leonardo-da-vinci",
+  "title": "Vitruvian Man",
+  "artist": "Leonardo da Vinci",
+  "collection": "masters",
+  "native": "3840x5457",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Vitruvian_Man_by_Leonardo_da_Vinci.jpg"
+ },
+ "12": {
+  "id": "sandro-botticelli-la-nascita-di-venere-google-art-project-",
+  "title": "The Birth of Venus",
+  "artist": "Sandro Botticelli",
+  "collection": "masters",
+  "native": "3840x2412",
+  "license": "Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:Sandro_Botticelli_-_La_nascita_di_Venere_-_Google_Art_Project_-_edited.jpg"
+ },
+ "13": {
+  "id": "sandro-botticelli-la-primavera-google-art-project",
+  "title": "Primavera",
+  "artist": "Sandro Botticelli",
+  "collection": "masters",
+  "native": "3840x2551",
+  "license": "Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:Sandro_Botticelli_-_La_Primavera_-_Google_Art_Project.jpg"
+ },
+ "14": {
+  "id": "michelangelo-creation-of-adam-cropped",
+  "title": "The Creation of Adam",
+  "artist": "Michelangelo",
+  "collection": "masters",
+  "native": "3524x1599",
+  "license": "Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:Michelangelo_-_Creation_of_Adam_%28cropped%29.jpg"
+ },
+ "15": {
+  "id": "raffael-058",
+  "title": "The School of Athens",
+  "artist": "Raphael",
+  "collection": "masters",
+  "native": "3840x2967",
+  "license": "Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:Raffael_058.jpg"
+ },
+ "16": {
+  "id": "titian-bacchus-and-ariadne",
+  "title": "Bacchus and Ariadne",
+  "artist": "Titian",
+  "collection": "masters",
+  "native": "3840x3475",
+  "license": "Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:Titian_Bacchus_and_Ariadne.jpg"
+ },
+ "17": {
+  "id": "the-calling-of-saint-matthew-caravaggo-1599-1600",
+  "title": "The Calling of Saint Matthew",
+  "artist": "Caravaggio",
+  "collection": "masters",
+  "native": "3840x3946",
+  "license": "Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:The_Calling_of_Saint_Matthew-Caravaggo_%281599-1600%29.jpg"
+ },
+ "18": {
+  "id": "the-night-watch-hd",
+  "title": "The Night Watch",
+  "artist": "Rembrandt van Rijn",
+  "collection": "masters",
+  "native": "3840x3217",
+  "license": "Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:The_Night_Watch_-_HD.jpg"
+ },
+ "19": {
+  "id": "rembrandt-van-rijn-self-portrait-google-art-project",
+  "title": "Self-Portrait with Two Circles",
+  "artist": "Rembrandt van Rijn",
+  "collection": "masters",
+  "native": "3840x4974",
+  "license": "Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:Rembrandt_van_Rijn_-_Self-Portrait_-_Google_Art_Project.jpg"
+ },
+ "20": {
+  "id": "rembrandt-the-anatomy-lesson-of-dr-nicolaes-tulp",
+  "title": "The Anatomy Lesson of Dr Nicolaes Tulp",
+  "artist": "Rembrandt van Rijn",
+  "collection": "masters",
+  "native": "3840x2893",
+  "license": "Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:Rembrandt_-_The_Anatomy_Lesson_of_Dr_Nicolaes_Tulp.jpg"
+ }
+}

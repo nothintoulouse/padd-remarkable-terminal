@@ -1,0 +1,19 @@
+This repository is NOT under a single blanket licence.
+
+Default: original work in this repository (scripts, configuration, documentation,
+research notes, and curation metadata) is MIT-licensed — see `LICENSES/MIT.txt`.
+
+Exception: `patches/literm-eink-colourtable.patch` and `patches/README.md` are a
+derivative of `asivery/rm-literm`, which is licensed under the GNU General Public
+License, version 2. Those files — and anything built from them — are governed by
+`LICENSES/GPL-2.0.txt`, not by MIT.
+
+`NOTICE.md` lists every third-party project referenced, and `PROVENANCE.md` gives a
+per-file origin, licence, and modification record, including the components that are
+deliberately held back because their provenance is unresolved. Read both before
+reusing anything here.
+
+Documentation in `docs/` describes observed behavior of third-party and vendor
+software for interoperability purposes. It contains no vendor code and is MIT.
+
+No warranty of any kind. Modifying your device is at your own risk.

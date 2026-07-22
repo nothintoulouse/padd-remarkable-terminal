@@ -1,0 +1,182 @@
+{
+ "1": {
+  "id": "vesalius-color-1543",
+  "title": "Vesalius color-1543",
+  "artist": "Jan van Calcar",
+  "collection": "anatomy",
+  "native": "1600x2255",
+  "license": "Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:Vesalius_color-1543.jpg"
+ },
+ "2": {
+  "id": "gray1172",
+  "title": "Gray1172",
+  "artist": "Henry Vandyke Carter",
+  "collection": "anatomy",
+  "native": "1644x1214",
+  "license": "Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:Gray1172.png"
+ },
+ "3": {
+  "id": "bourgery-portrait",
+  "title": "Bourgery Portrait",
+  "artist": "Nicolas Eustache Maurin",
+  "collection": "anatomy",
+  "native": "2310x3251",
+  "license": "Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:Bourgery_Portrait.jpg"
+ },
+ "4": {
+  "id": "3rd-nerve-figure-by-vesalius-wellcome-l0003678",
+  "title": "3rd nerve-figure, by Vesalius.",
+  "artist": "Unknown",
+  "collection": "anatomy",
+  "native": "1072x1912",
+  "license": "CC BY 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:3rd_nerve-figure%2C_by_Vesalius._Wellcome_L0003678.jpg"
+ },
+ "5": {
+  "id": "brain-diagram-fr",
+  "title": "Brain diagram fr",
+  "artist": "Mysid,  traduit par JDifool",
+  "collection": "anatomy",
+  "native": "1539x1036",
+  "license": "Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:Brain_diagram_fr.png"
+ },
+ "6": {
+  "id": "bourgery-angiologie",
+  "title": "Bourgery Angiologie",
+  "artist": "Nicolas Henri Jacob",
+  "collection": "anatomy",
+  "native": "3159x2169",
+  "license": "Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:Bourgery_Angiologie.jpg"
+ },
+ "7": {
+  "id": "anatomical-study-from-de-humani-corporis-fabrica-by-vesali",
+  "title": "Anatomical Study, illustration from De Humani Corporis Fabrica by Andreas Vesalius 1514-64",
+  "artist": "Unknown",
+  "collection": "anatomy",
+  "native": "1052x1796",
+  "license": "CC BY 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Anatomical_Study_from_De_Humani_Corporis_Fabrica_by_Vesalius_1543_Wellcome_L0001657.jpg"
+ },
+ "8": {
+  "id": "brain-diagram-ja",
+  "title": "Brain diagram ja",
+  "artist": "Mysid,  translated by Was a bee",
+  "collection": "anatomy",
+  "native": "1600x1142",
+  "license": "Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:Brain_diagram_ja.png"
+ },
+ "9": {
+  "id": "bourgery-neuroanatomie",
+  "title": "Bourgery Neuroanatomie",
+  "artist": "Nicolas-Henri Jacob",
+  "collection": "anatomy",
+  "native": "1890x2298",
+  "license": "Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:Bourgery_Neuroanatomie.jpg"
+ },
+ "10": {
+  "id": "andreae-vesalii-bruxellensis-wellcome-l0063808",
+  "title": "Andreae Vesalii Bruxellensis",
+  "artist": "Unknown",
+  "collection": "anatomy",
+  "native": "3840x5820",
+  "license": "CC BY 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Andreae_Vesalii_Bruxellensis_Wellcome_L0063808.jpg"
+ },
+ "11": {
+  "id": "bourgery-jacob-traite-complet-de-l-anatomie-wellcome-l0005",
+  "title": "Bourgery &amp; Jacob, \"Traite complet de l'anatomie ...\"",
+  "artist": "Unknown",
+  "collection": "anatomy",
+  "native": "1250x1527",
+  "license": "CC BY 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Bourgery_%26_Jacob%2C_%22Traite_complet_de_l%27anatomie_...%22_Wellcome_L0005364.jpg"
+ },
+ "12": {
+  "id": "andreae-vesalii-bruxellensis-wellcome-l0063811",
+  "title": "Andreae Vesalii Bruxellensis",
+  "artist": "Unknown",
+  "collection": "anatomy",
+  "native": "3840x5694",
+  "license": "CC BY 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Andreae_Vesalii_Bruxellensis_Wellcome_L0063811.jpg"
+ },
+ "13": {
+  "id": "bourgery-jacob-traite-complet-de-l-anatomie-de-l-homme-wel",
+  "title": "Bourgery &amp; Jacob, \"Traite complet de l'anatomie de l'homme\"",
+  "artist": "Unknown",
+  "collection": "anatomy",
+  "native": "1584x1234",
+  "license": "CC BY 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Bourgery_%26_Jacob%2C_%22Traite_complet_de_l%27anatomie_de_l%27homme%22_Wellcome_L0013278.jpg"
+ },
+ "14": {
+  "id": "andreae-vesalii-bruxellensis-wellcome-l0063815",
+  "title": "Andreae Vesalii Bruxellensis",
+  "artist": "Unknown",
+  "collection": "anatomy",
+  "native": "3840x5819",
+  "license": "CC BY 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Andreae_Vesalii_Bruxellensis_Wellcome_L0063815.jpg"
+ },
+ "15": {
+  "id": "bourgery-jacob-traite-complet-de-l-anatomie-de-l-ho-3291c8",
+  "title": "Bourgery &amp; Jacob, \"Traite complet de l'anatomie de l'homme\"",
+  "artist": "Unknown",
+  "collection": "anatomy",
+  "native": "1534x1230",
+  "license": "CC BY 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Bourgery_%26_Jacob%2C_%22Traite_complet_de_l%27anatomie_de_l%27homme%22_Wellcome_L0013782.jpg"
+ },
+ "16": {
+  "id": "andreae-vesalii-bruxellensis-wellcome-l0063818",
+  "title": "Andreae Vesalii Bruxellensis",
+  "artist": "Unknown",
+  "collection": "anatomy",
+  "native": "3840x5809",
+  "license": "CC BY 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Andreae_Vesalii_Bruxellensis_Wellcome_L0063818.jpg"
+ },
+ "17": {
+  "id": "bourgery-jacob-traite-complet-de-l-anatomie-de-l-ho-88a3bd",
+  "title": "Bourgery &amp; Jacob, \"Traite complet de l'anatomie de l'homme\"",
+  "artist": "Unknown",
+  "collection": "anatomy",
+  "native": "1172x1628",
+  "license": "CC BY 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Bourgery_%26_Jacob%2C_%22Traite_complet_de_l%27anatomie_de_l%27homme%22_Wellcome_L0014791.jpg"
+ },
+ "18": {
+  "id": "andreae-vesalii-bruxellensis-wellcome-l0063821",
+  "title": "Andreae Vesalii Bruxellensis",
+  "artist": "Unknown",
+  "collection": "anatomy",
+  "native": "3840x5778",
+  "license": "CC BY 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Andreae_Vesalii_Bruxellensis_Wellcome_L0063821.jpg"
+ },
+ "19": {
+  "id": "bourgery-jacob-traite-complet-de-l-anatomie-de-l-ho-cab7d4",
+  "title": "Bourgery &amp; Jacob, \"Traite complet de l'anatomie de l'homme\"",
+  "artist": "Unknown",
+  "collection": "anatomy",
+  "native": "1556x1208",
+  "license": "CC BY 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Bourgery_%26_Jacob%2C_%22Traite_complet_de_l%27anatomie_de_l%27homme%22_Wellcome_L0017232.jpg"
+ },
+ "20": {
+  "id": "andreae-vesalii-bruxellensis-wellcome-l0063825",
+  "title": "Andreae Vesalii Bruxellensis",
+  "artist": "Unknown",
+  "collection": "anatomy",
+  "native": "3840x5865",
+  "license": "CC BY 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Andreae_Vesalii_Bruxellensis_Wellcome_L0063825.jpg"
+ }
+}

@@ -1,0 +1,7 @@
+# Keys-To-Go 2 BT keyboard: hold a wake-lock while connected so the device does
+# not slumber and drop the BT link mid-terminal-session. Modeled on the stock
+# 43-charger.rules wake_lock idiom. ATTRS{name} matches event4 only (the kbd
+# interface, not the event5/6 media nodes); on remove ATTRS is gone, so match
+# the ENV keys udev persists in its device db.
+ACTION=="add", SUBSYSTEM=="input", ENV{ID_INPUT_KEYBOARD}=="1", ENV{ID_BUS}=="bluetooth", ATTRS{name}=="Keys-To-Go 2 Keyboard", RUN+="/bin/sh -c 'echo btkbd >> /sys/power/wake_lock'"
+ACTION=="remove", SUBSYSTEM=="input", ENV{ID_INPUT_KEYBOARD}=="1", ENV{ID_BUS}=="bluetooth", RUN+="/bin/sh -c 'echo btkbd >> /sys/power/wake_unlock'"

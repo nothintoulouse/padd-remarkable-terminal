@@ -1,0 +1,32 @@
+#!/usr/bin/env bash
+# qr-browser — a fake "browser" for Claude Code's OAuth open step.
+# Set:  export BROWSER="$HOME/.local/bin/qr-browser"   (done globally in ~/.zshrc)
+# Claude Code invokes $BROWSER with the auth URL as the first argument. This shows
+# that URL BOTH as a scannable QR (for the browserless reMarkable → phone) AND as
+# copyable text (so MacBook sessions can just copy the link). In tmux it draws a
+# display-popup over Claude's TUI on whichever client is attached; otherwise it
+# prints straight to stdout.
+set -euo pipefail
+
+render() {  # $1 = url
+  printf 'Claude login — scan the QR with your phone, or copy the link below:\n\n'
+  qr -a "$1"
+  printf '\nURL (copyable):\n%s\n\n' "$1"
+  printf 'Authorize on the phone/browser, then paste the code into Claude.\n'
+}
+
+# Re-entry from inside the popup just renders.
+if [ "${1:-}" = "--render" ]; then
+  shift; [ -z "${1:-}" ] && exit 0
+  render "$1"; exit 0
+fi
+
+url="${1:-}"
+[ -z "$url" ] && exit 0
+if [ -n "${TMUX:-}" ]; then
+  # OAuth URLs contain & ? = % but never single quotes, so single-quoting is safe.
+  tmux display-popup -w 90% -h 90% -E \
+    "$HOME/.local/bin/qr-browser --render '$url'; printf 'Press Enter to close… '; read -r _"
+else
+  render "$url"
+fi

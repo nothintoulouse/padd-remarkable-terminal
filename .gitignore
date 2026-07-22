@@ -1,0 +1,27 @@
+.DS_Store
+
+# Never commit backups — a /home/root tarball contains SSH private keys and
+# your Wi-Fi pre-shared key.
+backups/
+*.tar.gz
+*.img
+*.img.gz
+
+# Filled-in configuration holding a Wi-Fi PSK. Only the .example template is tracked.
+known-hotspots.conf
+wifi_networks.conf
+
+# No compiled artifacts in this repository — see PROVENANCE.md.
+dist/
+*.so
+*.rcc
+
+# Fetched image corpora are never tracked; only metadata under art/ is.
+art/assets/
+art/**/*.jpg
+art/**/*.jpeg
+art/**/*.png
+# Cleared, EXIF-stripped media for the README goes in docs/media/ and IS tracked.
+
+__pycache__/
+*.pyc

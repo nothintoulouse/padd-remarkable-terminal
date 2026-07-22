@@ -1,0 +1,72 @@
+# The Masters — an Art History 101 canon. Format: Artist | Title
+# Chosen for canonical status AND scans that reward both fit-to-page and 1:1 zoom.
+# Resolve with scripts/resolve-canon.py, then REVIEW on a contact sheet before shipping.
+
+# --- Northern Renaissance
+Jan van Eyck | The Arnolfini Portrait
+Jan van Eyck | Ghent Altarpiece Adoration of the Mystic Lamb
+Hieronymus Bosch | The Garden of Earthly Delights
+Pieter Bruegel the Elder | The Tower of Babel
+Pieter Bruegel the Elder | Hunters in the Snow
+Pieter Bruegel the Elder | The Triumph of Death
+Albrecht Durer | Melencolia I
+Albrecht Durer | Young Hare | Albrecht Dürer - Hare, 1502 - Google Art Project.jpg
+
+# --- Italian Renaissance
+Leonardo da Vinci | Mona Lisa
+Leonardo da Vinci | The Last Supper
+Leonardo da Vinci | Vitruvian Man
+Sandro Botticelli | The Birth of Venus
+Sandro Botticelli | Primavera
+Michelangelo | The Creation of Adam | Michelangelo - Creation of Adam (cropped).jpg
+Raphael | The School of Athens | Raffael 058.jpg
+Titian | Bacchus and Ariadne
+
+# --- Baroque / Dutch Golden Age
+Caravaggio | The Calling of Saint Matthew
+Rembrandt van Rijn | The Night Watch
+Rembrandt van Rijn | Self-Portrait with Two Circles
+Rembrandt van Rijn | The Anatomy Lesson of Dr Nicolaes Tulp
+Johannes Vermeer | Girl with a Pearl Earring
+Johannes Vermeer | The Milkmaid
+Johannes Vermeer | View of Delft
+Diego Velazquez | Las Meninas
+Peter Paul Rubens | The Garden of Love
+
+# --- 18th-19th century
+Jean-Honore Fragonard | The Swing
+Francisco Goya | The Third of May 1808
+Francisco Goya | Saturn Devouring His Son
+Caspar David Friedrich | Wanderer above the Sea of Fog
+Theodore Gericault | The Raft of the Medusa
+Eugene Delacroix | Liberty Leading the People
+J M W Turner | The Fighting Temeraire
+J M W Turner | Rain Steam and Speed
+John Constable | The Hay Wain
+Katsushika Hokusai | The Great Wave off Kanagawa
+Utagawa Hiroshige | Sudden Shower over Shin-Ohashi Bridge and Atake
+
+# --- Impressionism / Post-Impressionism
+Claude Monet | Impression Sunrise
+Claude Monet | Water Lilies
+Claude Monet | Rouen Cathedral
+Edouard Manet | Le Dejeuner sur l'herbe
+Edouard Manet | A Bar at the Folies-Bergere
+Edgar Degas | The Ballet Class
+Pierre-Auguste Renoir | Bal du moulin de la Galette
+Georges Seurat | A Sunday Afternoon on the Island of La Grande Jatte
+Vincent van Gogh | The Starry Night
+Vincent van Gogh | Sunflowers
+Vincent van Gogh | Bedroom in Arles
+Vincent van Gogh | Wheatfield with Crows
+Vincent van Gogh | Self-Portrait
+Paul Cezanne | The Basket of Apples
+Paul Cezanne | Mont Sainte-Victoire
+Paul Gauguin | Where Do We Come From
+Henri Rousseau | The Sleeping Gypsy
+
+# --- Symbolism / early modern
+Gustav Klimt | The Kiss
+Edvard Munch | The Scream
+James Abbott McNeill Whistler | Whistlers Mother
+John Everett Millais | Ophelia

@@ -1,0 +1,521 @@
+{
+ "works": [
+  {
+   "file": "Jan van Eyck - Arnolfini Portrait - Macrophotography.jpg",
+   "native": "25311x34005",
+   "license": "Public domain",
+   "credit": "Jan van Eyck",
+   "date": "1434date QS:P571,+1434-00-00T0",
+   "artist": "Jan van Eyck",
+   "title": "The Arnolfini Portrait"
+  },
+  {
+   "file": "Lamgods open.jpg",
+   "native": "6265x4581",
+   "license": "Public domain",
+   "credit": "Jan van Eyck / Presumably Hubert van Eyck",
+   "date": "1432 / after 1432date QS:P,+14",
+   "artist": "Jan van Eyck",
+   "title": "Ghent Altarpiece Adoration of the Mystic Lamb"
+  },
+  {
+   "file": "The Garden of Earthly Delights by Bosch High Resolution.jpg",
+   "native": "30000x17078",
+   "license": "Public domain",
+   "credit": "Hieronymus Bosch",
+   "date": "between 1490 and 1500date QS:P",
+   "artist": "Hieronymus Bosch",
+   "title": "The Garden of Earthly Delights"
+  },
+  {
+   "file": "The Tower of Babel (Bruegel).jpg",
+   "native": "39683x29617",
+   "license": "Public domain",
+   "credit": "Pieter Brueghel the Elder",
+   "date": "1 January 1563date QS:P571,+15",
+   "artist": "Pieter Bruegel the Elder",
+   "title": "The Tower of Babel"
+  },
+  {
+   "file": "Pieter Bruegel the Elder - Hunters in the Snow (Winter) - Google Art Project.jpg",
+   "native": "6819x4853",
+   "license": "Public domain",
+   "credit": "Pieter Brueghel the Elder",
+   "date": "1565date QS:P571,+1565-00-00T0",
+   "artist": "Pieter Bruegel the Elder",
+   "title": "Hunters in the Snow"
+  },
+  {
+   "file": "The Triumph of Death by Pieter Bruegel the Elder.jpg",
+   "native": "2126x1517",
+   "license": "Public domain",
+   "credit": "Pieter Brueghel the Elder",
+   "date": "circa 1562date QS:P571,+1562-0",
+   "artist": "Pieter Bruegel the Elder",
+   "title": "The Triumph of Death"
+  },
+  {
+   "file": "Albrecht D\u00fcrer - Melencolia I - Google Art Project (427760).jpg",
+   "native": "4918x6257",
+   "license": "Public domain",
+   "credit": "Albrecht D\u00fcrer",
+   "date": "1514",
+   "artist": "Albrecht Durer",
+   "title": "Melencolia I"
+  },
+  {
+   "file": "Albrecht D\u00fcrer - Hare, 1502 - Google Art Project.jpg",
+   "native": "3731x4123",
+   "license": "Public domain",
+   "credit": "Albrecht D\u00fcrer",
+   "date": "1502",
+   "pinned": true,
+   "artist": "Albrecht Durer",
+   "title": "Young Hare"
+  },
+  {
+   "file": "Mona Lisa, by Leonardo da Vinci, from C2RMF.jpg",
+   "native": "7854x11498",
+   "license": "Public domain",
+   "credit": "Leonardo da Vinci",
+   "date": "between 1503 and 1505date QS:P",
+   "artist": "Leonardo da Vinci",
+   "title": "Mona Lisa"
+  },
+  {
+   "file": "The Last Supper - Leonardo Da Vinci - High Resolution 32x16.jpg",
+   "native": "9600x4800",
+   "license": "Public domain",
+   "credit": "Leonardo da Vinci",
+   "date": "from 1495 until 1498date QS:P5",
+   "artist": "Leonardo da Vinci",
+   "title": "The Last Supper"
+  },
+  {
+   "file": "Vitruvian Man by Leonardo da Vinci.jpg",
+   "native": "4386x6233",
+   "license": "CC BY-SA 4.0",
+   "credit": "Paris Orlando",
+   "date": "2019-11-09 15:09:47",
+   "artist": "Leonardo da Vinci",
+   "title": "Vitruvian Man"
+  },
+  {
+   "file": "Sandro Botticelli - La nascita di Venere - Google Art Project - edited.jpg",
+   "native": "30000x18840",
+   "license": "Public domain",
+   "credit": "Sandro Botticelli",
+   "date": "1485",
+   "artist": "Sandro Botticelli",
+   "title": "The Birth of Venus"
+  },
+  {
+   "file": "Sandro Botticelli - La Primavera - Google Art Project.jpg",
+   "native": "5084x3377",
+   "license": "Public domain",
+   "credit": "Sandro Botticelli",
+   "date": "between 1480 and 1485date QS:P",
+   "artist": "Sandro Botticelli",
+   "title": "Primavera"
+  },
+  {
+   "file": "Michelangelo - Creation of Adam (cropped).jpg",
+   "native": "3524x1599",
+   "license": "Public domain",
+   "credit": "Michelangelo",
+   "date": "circa 1511date QS:P571,+1511-0",
+   "pinned": true,
+   "artist": "Michelangelo",
+   "title": "The Creation of Adam"
+  },
+  {
+   "file": "Raffael 058.jpg",
+   "native": "6045x4671",
+   "license": "Public domain",
+   "credit": "Raphael",
+   "date": "1509-1510",
+   "pinned": true,
+   "artist": "Raphael",
+   "title": "The School of Athens"
+  },
+  {
+   "file": "Titian Bacchus and Ariadne.jpg",
+   "native": "4670x4226",
+   "license": "Public domain",
+   "credit": "Titian",
+   "date": "between 1520 and 1523date QS:P",
+   "artist": "Titian",
+   "title": "Bacchus and Ariadne"
+  },
+  {
+   "file": "The Calling of Saint Matthew-Caravaggo (1599-1600).jpg",
+   "native": "9770x10039",
+   "license": "Public domain",
+   "credit": "Caravaggio",
+   "date": "circa 1599-1600",
+   "artist": "Caravaggio",
+   "title": "The Calling of Saint Matthew"
+  },
+  {
+   "file": "The Night Watch - HD.jpg",
+   "native": "57813x48438",
+   "license": "Public domain",
+   "credit": "Rembrandt",
+   "date": "1642",
+   "artist": "Rembrandt van Rijn",
+   "title": "The Night Watch"
+  },
+  {
+   "file": "Rembrandt van Rijn - Self-Portrait - Google Art Project.jpg",
+   "native": "12243x15859",
+   "license": "Public domain",
+   "credit": "Rembrandt",
+   "date": "1659date QS:P571,+1659-00-00T0",
+   "artist": "Rembrandt van Rijn",
+   "title": "Self-Portrait with Two Circles"
+  },
+  {
+   "file": "Rembrandt - The Anatomy Lesson of Dr Nicolaes Tulp.jpg",
+   "native": "6000x4520",
+   "license": "Public domain",
+   "credit": "Rembrandt",
+   "date": "1632\u00a0Baroque (late 16th centur",
+   "artist": "Rembrandt van Rijn",
+   "title": "The Anatomy Lesson of Dr Nicolaes Tulp"
+  },
+  {
+   "file": "1665 Girl with a Pearl Earring.jpg",
+   "native": "12285x14550",
+   "license": "Public domain",
+   "credit": "Johannes Vermeer",
+   "date": "1665",
+   "artist": "Johannes Vermeer",
+   "title": "Girl with a Pearl Earring"
+  },
+  {
+   "file": "Johannes Vermeer - Het melkmeisje - Google Art Project.jpg",
+   "native": "4000x4485",
+   "license": "Public domain",
+   "credit": "Johannes Vermeer",
+   "date": "circa 1660date QS:P571,+1660-0",
+   "artist": "Johannes Vermeer",
+   "title": "The Milkmaid"
+  },
+  {
+   "file": "Johannes Vermeer - De Soldaat en het Lachende Meisje - Google Art Project.jpg",
+   "native": "4785x5213",
+   "license": "Public domain",
+   "credit": "Johannes Vermeer",
+   "date": "circa 1657date QS:P571,+1657-0",
+   "artist": "Johannes Vermeer",
+   "title": "View of Delft"
+  },
+  {
+   "file": "Las Meninas, by Diego Vel\u00e1zquez, from Prado in Google Earth.jpg",
+   "native": "26065x30000",
+   "license": "Public domain",
+   "credit": "Diego Vel\u00e1zquez",
+   "date": "between 1656 and 1657date QS:P",
+   "artist": "Diego Velazquez",
+   "title": "Las Meninas"
+  },
+  {
+   "file": "El Jard\u00edn del Amor (Rubens).jpg",
+   "native": "4907x3387",
+   "license": "Public domain",
+   "credit": "Peter Paul Rubens",
+   "date": "between 1630 and 1635date QS:P",
+   "artist": "Peter Paul Rubens",
+   "title": "The Garden of Love"
+  },
+  {
+   "file": "Jean-Honor\u00e9 Fragonard - The Swing - Google Art Project.jpg",
+   "native": "3817x4483",
+   "license": "Public domain",
+   "credit": "Jean-Honor\u00e9 Fragonard",
+   "date": "circa 1775date QS:P571,+1775-0",
+   "artist": "Jean-Honore Fragonard",
+   "title": "The Swing"
+  },
+  {
+   "file": "El Tres de Mayo, by Francisco de Goya, from Prado in Google Earth-x0-y1.jpg",
+   "native": "29952x29952",
+   "license": "Public domain",
+   "credit": "Francisco Goya",
+   "date": "In 1814",
+   "artist": "Francisco Goya",
+   "title": "The Third of May 1808"
+  },
+  {
+   "file": "Francisco de Goya, Saturno devorando a su hijo (1819-1823).jpg",
+   "native": "1661x3051",
+   "license": "Public domain",
+   "credit": "Francisco Goya",
+   "date": "between 1820 and 1823date QS:P",
+   "artist": "Francisco Goya",
+   "title": "Saturn Devouring His Son"
+  },
+  {
+   "file": "Caspar David Friedrich - Wanderer above the Sea of Fog.jpeg",
+   "native": "5256x6742",
+   "license": "Public domain",
+   "credit": "Caspar David Friedrich",
+   "date": "1818",
+   "artist": "Caspar David Friedrich",
+   "title": "Wanderer above the Sea of Fog"
+  },
+  {
+   "file": "Raft of Medusa by Theodore Gericault (5986770257).jpg",
+   "native": "2530x1705",
+   "license": "CC BY 2.0",
+   "credit": "Th\u00e9odore G\u00e9ricault",
+   "date": "2010-04-18 08:14",
+   "artist": "Theodore Gericault",
+   "title": "The Raft of the Medusa"
+  },
+  {
+   "file": "Eug\u00e8ne Delacroix - Liberty Leading the People.jpeg",
+   "native": "4961x3937",
+   "license": "Public domain",
+   "credit": "Eug\u00e8ne Delacroix",
+   "date": "between October 1830 and Decem",
+   "artist": "Eugene Delacroix",
+   "title": "Liberty Leading the People"
+  },
+  {
+   "file": "Turner, J. M. W. - The Fighting T\u00e9m\u00e9raire tugged to her last Berth to be broken.jpg",
+   "native": "6000x4455",
+   "license": "Public domain",
+   "credit": "J. M. W. Turner",
+   "date": "1839date QS:P571,+1839-00-00T0",
+   "artist": "J M W Turner",
+   "title": "The Fighting Temeraire"
+  },
+  {
+   "file": "Rain Steam and Speed the Great Western Railway.jpg",
+   "native": "5661x4226",
+   "license": "Public domain",
+   "credit": "J. M. W. Turner",
+   "date": "1844date QS:P571,+1844-00-00T0",
+   "artist": "J M W Turner",
+   "title": "Rain Steam and Speed"
+  },
+  {
+   "file": "John-constable-the-hay-wain.jpg",
+   "native": "6128x4226",
+   "license": "CC0",
+   "credit": "John Constable",
+   "date": "between 1821 and 1821date QS:P",
+   "artist": "John Constable",
+   "title": "The Hay Wain"
+  },
+  {
+   "file": "Katsushika Hokusai - The Great Wave off the Coast of Kanagawa LCCN2008660568.jpg",
+   "native": "8561x6037",
+   "license": "Public domain",
+   "credit": "Katsushika, Hokusai, 1760-1849, artist",
+   "date": "1826",
+   "artist": "Katsushika Hokusai",
+   "title": "The Great Wave off Kanagawa"
+  },
+  {
+   "file": "Hiroshige, Sudden shower over Shin-\u014chashi bridge and Atake, 1857.jpg",
+   "native": "5357x8117",
+   "license": "Public domain",
+   "credit": "Utagawa Hiroshige",
+   "date": "1857",
+   "artist": "Utagawa Hiroshige",
+   "title": "Sudden Shower over Shin-Ohashi Bridge and Atake"
+  },
+  {
+   "file": "Monet - Impression, Sunrise.jpg",
+   "native": "5773x4478",
+   "license": "Public domain",
+   "credit": "Claude Monet",
+   "date": "1872date QS:P571,+1872-00-00T0",
+   "artist": "Claude Monet",
+   "title": "Impression Sunrise"
+  },
+  {
+   "file": "Claude Monet - Water Lilies - Google Art Project.jpg",
+   "native": "5610x5269",
+   "license": "Public domain",
+   "credit": "Claude Monet",
+   "date": "1922date QS:P571,+1922-00-00T0",
+   "artist": "Claude Monet",
+   "title": "Water Lilies"
+  },
+  {
+   "file": "Claude Monet - Rouen Cathedral, West Fa\u00e7ade - Google Art Project.jpg",
+   "native": "5663x8813",
+   "license": "Public domain",
+   "credit": "Claude Monet",
+   "date": "1894date QS:P571,+1894-00-00T0",
+   "artist": "Claude Monet",
+   "title": "Rouen Cathedral"
+  },
+  {
+   "file": "Edouard Manet - Luncheon on the Grass - Google Art Project.jpg",
+   "native": "5649x4389",
+   "license": "Public domain",
+   "credit": "\u00c9douard Manet",
+   "date": "1863date QS:P571,+1863-00-00T0",
+   "artist": "Edouard Manet",
+   "title": "Le Dejeuner sur l'herbe"
+  },
+  {
+   "file": "\"Un Bar aux Folies-Berg\u00e8re\" by \u00c9douard Manet (1882).jpg",
+   "native": "12580x9236",
+   "license": "Public domain",
+   "credit": "\u00c9douard Manet",
+   "date": "1882",
+   "artist": "Edouard Manet",
+   "title": "A Bar at the Folies-Bergere"
+  },
+  {
+   "file": "Edgar Degas - The Ballet Class - Google Art Project.jpg",
+   "native": "3950x4535",
+   "license": "Public domain",
+   "credit": "Edgar Degas",
+   "date": "(1871 - 1874)",
+   "artist": "Edgar Degas",
+   "title": "The Ballet Class"
+  },
+  {
+   "file": "Auguste Renoir - Dance at Le Moulin de la Galette - Google Art Project.jpg",
+   "native": "40869x30379",
+   "license": "Public domain",
+   "credit": "Pierre-Auguste Renoir",
+   "date": "1876date QS:P571,+1876-00-00T0",
+   "artist": "Pierre-Auguste Renoir",
+   "title": "Bal du moulin de la Galette"
+  },
+  {
+   "file": "Georges Seurat - A Sunday on La Grande Jatte -- 1884 - Google Art Project.jpg",
+   "native": "30000x19970",
+   "license": "Public domain",
+   "credit": "Georges Seurat",
+   "date": "1884",
+   "artist": "Georges Seurat",
+   "title": "A Sunday Afternoon on the Island of La Grande Jatte"
+  },
+  {
+   "file": "Van Gogh - Starry Night - Google Art Project.jpg",
+   "native": "44567x35291",
+   "license": "Public domain",
+   "credit": "Vincent van Gogh",
+   "date": "1889date QS:P571,+1889-00-00T0",
+   "artist": "Vincent van Gogh",
+   "title": "The Starry Night"
+  },
+  {
+   "file": "Vincent Willem van Gogh, Dutch - Sunflowers - Google Art Project.jpg",
+   "native": "4562x5801",
+   "license": "Public domain",
+   "credit": "Vincent van Gogh",
+   "date": "Arles, January 1889",
+   "artist": "Vincent van Gogh",
+   "title": "Sunflowers"
+  },
+  {
+   "file": "Vincent van Gogh - De slaapkamer - Google Art Project.jpg",
+   "native": "30000x23803",
+   "license": "Public domain",
+   "credit": "",
+   "date": "",
+   "artist": "Vincent van Gogh",
+   "title": "Bedroom in Arles"
+  },
+  {
+   "file": "Van Gogh, Wheatfield with crows.jpg",
+   "native": "4921x2361",
+   "license": "Public domain",
+   "credit": "Vincent van Gogh",
+   "date": "July 1890date QS:P571,+1890-07",
+   "artist": "Vincent van Gogh",
+   "title": "Wheatfield with Crows"
+  },
+  {
+   "file": "Vincent van Gogh - Self-Portrait - Google Art Project (454045).jpg",
+   "native": "4747x6000",
+   "license": "Public domain",
+   "credit": "Vincent van Gogh",
+   "date": "1887",
+   "artist": "Vincent van Gogh",
+   "title": "Self-Portrait"
+  },
+  {
+   "file": "Paul c\u00e9zanne, la tavola di cucina, 1888-90, 02.JPG",
+   "native": "3456x2304",
+   "license": "CC BY 3.0",
+   "credit": "Sailko",
+   "date": "2015-12-09 14:56:35",
+   "artist": "Paul Cezanne",
+   "title": "The Basket of Apples"
+  },
+  {
+   "file": "Paul Cezanne - Mont Sainte-Victoire and Ch\u00e2teau Noir - Google Art Project.jpg",
+   "native": "5001x3982",
+   "license": "Public domain",
+   "credit": "Paul C\u00e9zanne",
+   "date": "1904",
+   "artist": "Paul Cezanne",
+   "title": "Mont Sainte-Victoire"
+  },
+  {
+   "file": "Boston Gauguin D'o\u00f9 venons-nous? 01.jpg",
+   "native": "5184x3364",
+   "license": "CC BY-SA 4.0",
+   "credit": "Miguel Hermoso Cuesta",
+   "date": "2016-08-02 19:38:11",
+   "artist": "Paul Gauguin",
+   "title": "Where Do We Come From"
+  },
+  {
+   "file": "Henri Rousseau, The Sleeping Gypsy (50392196838).jpg",
+   "native": "6000x4000",
+   "license": "CC BY 2.0",
+   "credit": "Andrew Milligan sumo",
+   "date": "2018-05-15 20:22",
+   "artist": "Henri Rousseau",
+   "title": "The Sleeping Gypsy"
+  },
+  {
+   "file": "The Kiss - Gustav Klimt - Google Cultural Institute.jpg",
+   "native": "7376x7401",
+   "license": "Public domain",
+   "credit": "Gustav Klimt",
+   "date": "1907\u20131908",
+   "artist": "Gustav Klimt",
+   "title": "The Kiss"
+  },
+  {
+   "file": "Edvard Munch - The Scream - Google Art Project.jpg",
+   "native": "6232x7880",
+   "license": "Public domain",
+   "credit": "Edvard Munch",
+   "date": "1910",
+   "artist": "Edvard Munch",
+   "title": "The Scream"
+  },
+  {
+   "file": "Reproductie van Whistler's Mother door James Abbott McNeill Whistler Bildnis meiner Mutter (Luxembourg, Paris) (titel op object), RP-F-2001-7-968-6-142.jpg",
+   "native": "7618x4906",
+   "license": "CC0",
+   "credit": "Rijksmuseum",
+   "date": "ca. 1898 - in of voor 1903",
+   "artist": "James Abbott McNeill Whistler",
+   "title": "Whistlers Mother"
+  },
+  {
+   "file": "John Everett Millais - Ophelia - Google Art Project.jpg",
+   "native": "7087x4820",
+   "license": "Public domain",
+   "credit": "John Everett Millais",
+   "date": "circa 1851date QS:P571,+1851-0",
+   "artist": "John Everett Millais",
+   "title": "Ophelia"
+  }
+ ],
+ "missing": []
+}

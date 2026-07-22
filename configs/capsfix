@@ -1,0 +1,17 @@
+#!/bin/sh
+# PADD — capsfix. Unstick a latched Caps Lock (or any stuck literm Qt keyboard
+# state) on the device by re-injecting XOVI + restarting xochitl. Runs on the remote host,
+# drives the device over the tailnet. Installed at ~/.local/bin/capsfix (on PATH, so
+# it's typeable by bare name — unlike ~/bin which isn't on the maintainer's PATH).
+#
+# WHY this exists: Caps Lock is remapped to Esc on the device (libepaper patch), so a
+# latched caps state — which happens when the KTG2 keyboard sleeps/wakes and
+# re-enumerates — has NO toggle-off key. literm runs inside xochitl, so the only
+# external clear is a xochitl restart. `xovi/start` restarts it WITH XOVI re-injected
+# (fresh libepaper handler => m_capsLock reset). See LOG 2026-07-07 "Stuck Caps Lock".
+#
+# Case note: the remote host's filesystem is case-insensitive, so typing CAPSFIX resolves
+# to this same file — handy when the very bug you're fixing has your shell in ALL CAPS.
+echo "capsfix: restarting xochitl on padd (re-injecting XOVI)…"
+ssh -o ConnectTimeout=8 root@padd /home/root/xovi/start
+echo "capsfix: done — reopen literm; caps should be normal."

@@ -1,0 +1,20 @@
+#!/usr/bin/env bash
+# qr-login — scrape the pending Claude Code OAuth URL off the visible tmux pane
+# and render it as a QR. Intended to run inside `tmux display-popup -E`.
+#
+# Usage (from the F2 binding, which passes the *active* pane id, not the popup):
+#   bind -n F2 display-popup -w 90% -h 90% -E "~/.local/bin/qr-login '#{pane_id}'"
+set -euo pipefail
+pane="${1:-}"
+# -J rejoins wrapped lines so a long URL reassembles into one contiguous string.
+cap=$(tmux capture-pane -pJ ${pane:+-t "$pane"} 2>/dev/null || true)
+url=$(printf '%s\n' "$cap" | grep -oE 'https://claude\.(ai|com)/[^[:space:]]+' | tail -1 || true)
+if [ -z "$url" ]; then
+  printf 'No claude.ai/claude.com login URL on screen.\nRun /login first, then press the QR key.\n\n'
+  read -r -p "Press Enter to close… " _ || true
+  exit 0
+fi
+printf 'Login URL:\n%s\n\n' "$url"
+qr -a "$url"
+printf '\nScan with phone -> authorize -> type the short code into Claude.\n'
+read -r -p "Press Enter to close… " _ || true

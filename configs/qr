@@ -1,0 +1,14 @@
+#!/usr/bin/env bash
+# qr — render text/URL as a scannable QR in the terminal.
+#   qr "https://…"      |   echo "…" | qr      |   qr   (then paste, Ctrl-D)
+#   -a  → ASCII (#/space) mode: more robust on quirky fonts / e-ink, just bigger.
+set -euo pipefail
+fmt=ANSIUTF8
+if [ "${1:-}" = "-a" ]; then fmt=ASCII; shift; fi
+text="${1:-}"
+[ -z "$text" ] && text="$(cat)"
+if command -v qrencode >/dev/null 2>&1; then
+  qrencode -t "$fmt" -m 2 -- "$text"
+else
+  printf '%s' "$text" | curl -fsS -F-=\<- qrenco.de
+fi

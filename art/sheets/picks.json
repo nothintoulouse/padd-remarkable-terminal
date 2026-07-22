@@ -1,0 +1,30 @@
+{
+ "haeckel_colour_plates": [
+  "Haeckel Bryozoa minor restoration.jpg",
+  "Haeckel Bryozoa.jpg",
+  "Haeckel Ciliata.jpg",
+  "Haeckel Crinoidea.jpg",
+  "Haeckel Ctenophorae.jpg",
+  "Haeckel Desmidiea.jpg",
+  "Haeckel Discoidea.jpg",
+  "Haeckel Filicinae 92.jpg",
+  "Haeckel Filicinae.jpg",
+  "Haeckel Leptomedusae.jpg",
+  "Haeckel Melethallia.jpg",
+  "Haeckel Muscinae.jpg"
+ ],
+ "pulp_vivid": [
+  "Amazing Stories 1927 08.jpg",
+  "Amazing stories 192707.jpg",
+  "Amazing stories 192711.jpg",
+  "Amazing stories 192808.jpg",
+  "Amazing Stories April 1926.jpg",
+  "Amazing Stories August 1926.jpg",
+  "Amazing Stories March 1929.jpg"
+ ],
+ "_notes": {
+  "haeckel": "Rule found by eye on the contact sheets: files titled 'Haeckel <Taxon>' are clean full-bleed plate scans; everything else in the category is a PHOTOGRAPH OF THE BOOK (page edge, spine shadow, cream margins). Of the clean plates, these 12 are the colour ones. No automatic chroma threshold reproduced this: 0.05 took muted yellow-on-black (Blastoidea, Lichenes) and dropped the pale pastel Ciliata.",
+  "pulp": "Only 12 of 60 candidates survive (>=1300px AND a year <=1930 in the title). Dropped: #7/#11 are the same April 1926 cover; #3/#6/#10/#12 are faded scans of aged newsprint.",
+  "known_gap": "ZERO Frank R. Paul illustrations pass, because year_ok() reads the year from the TITLE and his plates are undated there. Commons carries DateTimeOriginal in extmetadata. Reading that would recover legitimately-PD art we are throwing away."
+ }
+}
