@@ -51,32 +51,44 @@ listed as unresolved rather than guessed.
 | `configs/known-hotspots.conf.example` | Original template | Brayden Toulouse | — | MIT | Template only; never held a real value | — | Publish |
 | `art/sheets/*.json`, `art/canon/*.json`, `art/canon/*.txt` | Original curation manifests | Brayden Toulouse (curation); the works themselves are third-party | Records `title`, `artist`, `license`, and `source` URL per work | MIT (the *manifest*); each listed work carries its own stated licence | none needed | Preserves creator, title, licence, and source URL per work | Publish (metadata only) |
 | `art/GALLERY.md`, `art/GALLERY-SOURCES.md` | Original | Brayden Toulouse | — | MIT | Name references generalized | Records per-source licence verdicts, including unresolved ones | Publish |
+| **`playground/playground.pro`** | **Follows the XOVI extension build structure; comparable to rm-literm's `.pro`** | **XOVI (asivery); comparison target rm-literm (asivery)** | **Not pinned — upstream identity ASSERTED, NOT VERIFIED** | **GPL-2.0 (conservative default)** | **Retargeted 2026-07-08 to the `playground` target with this project's own sources, headers, resources; xovigen invocation pointed at `playground.xovi`** | **GPLv2 §2(a) change notice in file header + `playground/README.md`** | **Publish as GPL-2.0** |
+| **`playground/playground.xovi`** | **XOVI extension descriptor format** | **XOVI (asivery)** | **Not pinned — format identity ASSERTED, NOT VERIFIED** | **GPL-2.0 (conservative default)** | **Written for this extension 2026-07-08. File left byte-identical to the private version — the descriptor parser's comment support is unknown, so no header was injected; its notice lives in `playground/README.md`** | **Notice in `playground/README.md` (not in-file, deliberately)** | **Publish as GPL-2.0** |
+| **`playground/src/xovibase.c`** | **Follows the XOVI extension entry-point pattern** | **XOVI (asivery)** | **Not pinned — upstream identity ASSERTED, NOT VERIFIED** | **GPL-2.0 (conservative default)** | **Changed 2026-07-08 to call this project's `registerQMLTypes()` from `_xovi_construct()`** | **GPLv2 §2(a) change notice in file header** | **Publish as GPL-2.0** |
+| **`playground/appload/manifest.json`** | **rm-appload application manifest schema** | **rm-appload (asivery)** | **Not pinned — schema identity ASSERTED, NOT VERIFIED** | **GPL-2.0 (conservative default)** | **Written for this app 2026-07-08. Left byte-identical — JSON admits no comments, so no header was injected** | **Notice in `playground/README.md` (not in-file, necessarily)** | **Publish as GPL-2.0** |
+| `playground/src/entry.cpp`, `src/metrics.cpp`, `src/metrics.h` | Original | Brayden Toulouse | — | GPL-2.0 (because it forms part of this directory; **not** derived from upstream) | Licence header added 2026-07-21 | GPL-2.0 header | Publish as GPL-2.0 |
+| `playground/qml/Main.qml`, `appload/ui/main.qml`, `scenes/*.qml` (18 files) | Original | Brayden Toulouse | — | GPL-2.0 (directory licence; **not** derived from upstream) | Licence headers added 2026-07-21; one operator name generalized in `rotprobe.qml` | GPL-2.0 header | Publish as GPL-2.0 |
+| `playground/qml.qrc`, `appload/application.qrc` | Original Qt resource lists | Brayden Toulouse | — | GPL-2.0 (directory licence) | Licence comment added 2026-07-21 | GPL-2.0 comment | Publish as GPL-2.0 |
+| **`playground/appload/icon.png`** | **REPLACED — original, drawn from scratch 2026-07-21** | **Brayden Toulouse** | — | **GPL-2.0 (directory licence)** | **The private version's base shape carried Figma export ids (`clip0_475_2473`) and Inkscape metadata (`sodipodi:docname="terminal.svg"`), indicating a third-party export of unverified origin. It was NOT published. This is a fresh trivial-geometry replacement. Despite the `.png` name the file is SVG — the launcher loads that fixed filename** | Replacement noted in-file | **Publish as GPL-2.0** |
+| `scripts/build-playground.sh`, `deploy-playground.sh`, `gate-and-start-playground.sh`, `pg-scene.sh`, `pg-smoke.sh`, `pg-sync-scenes.sh` | Original | Brayden Toulouse | Clones XOVI at build time; nothing vendored | MIT (they are build/deploy drivers outside `playground/`, containing no GPL-derived code) | Host names → `$USB_HOST` / generic | Names its upstream project | Publish |
 | `LICENSES/GPL-2.0.txt` | Verbatim GNU GPL v2 | Free Software Foundation | 1991 | Verbatim-copy permitted | None (verbatim; MD5 `59530bdf33659b29e73d4adb9f9f6552`) | — | Publish |
 | `LICENSES/MIT.txt` | MIT licence text | — | — | — | Copyright line set to Brayden Toulouse, 2026 | — | Publish |
 
 ## Unresolved — requires a decision before publication
 
-### 1. The e-ink playground (`playground/`) — HELD BACK
+### 1. The e-ink playground (`playground/`) — PUBLISHED UNDER GPL-2.0 BY DECISION
 
-The private repository contains a QML/C++ e-ink test harness (18 test scenes, a
-metrics API, hot-reloading) built as an XOVI extension with an AppLoad frontend. It is
-the most reusable single artifact in the project and it is **deliberately absent from
-this candidate**, because four scaffold files follow upstream templates whose licences
-were not verified:
+**Resolved 2026-07-21 by a deliberate licensing decision, not by verification.**
 
-| File | Concern |
-|---|---|
-| `playground/src/xovibase.c` | 8-line XOVI construction glue including the generated `xovi.h`; follows the XOVI extension pattern. Written or copied? |
-| `playground/playground.pro` | qmake project invoking `xovigen.py` from the XOVI repo; structurally the documented XOVI extension build |
-| `playground/playground.xovi` | XOVI extension descriptor — a format defined by XOVI |
-| `playground/appload/manifest.json` | AppLoad manifest — a schema defined by rm-appload |
+The playground is published, licensed **GPL-2.0** in full. The reasoning: assume the
+strictest licence that could plausibly apply, ship it with complete attribution and
+change notices, and get the artifact public — rather than withhold it pending a
+question that cannot be settled offline.
 
-**To clear it:** confirm the licence declared by `asivery/xovi` and `asivery/rm-appload`,
-and diff these four files against the upstream templates and against `rm-literm`'s
-`.pro` (rm-literm is GPL-2.0 — if the build files were adapted from it, the playground
-inherits GPL-2.0, not MIT). The scene `.qml` files and `src/metrics.cpp` appear to be
-original and would be publishable under either outcome; the whole directory is held
-until the scaffold question is answered.
+**What remains unverified, stated plainly:** it is *not* established that any specific
+upstream file was copied into this project. Four scaffold files follow structures
+defined by XOVI and rm-appload, closely comparable to rm-literm's (GPL-2.0), and it
+could not be determined offline whether they were written from upstream documentation
+or adapted from upstream template files. **GPL-2.0 was chosen as the conservative
+default, not because a specific upstream file was confirmed as the source.**
+
+The remaining honest step, if anyone wants certainty: diff the four scaffold files
+against the current upstream templates and against rm-literm's `.pro`, and read the
+licence each upstream project declares. That would either confirm GPL-2.0 as
+*required* or show that a permissive licence was always available. Publishing under
+GPL-2.0 is safe under either outcome.
+
+Change notices required by GPLv2 §2(a) are carried in `playground/README.md` and in
+each affected file's own header.
 
 ### 2. The compiled terminal extension — OMITTED BY DECISION
 
@@ -91,7 +103,9 @@ set as this `v0.1.6` patch. That relationship is documented as *unresolved* in
 
 ### 3. `dist/playground-aarch64.so`, `dist/playground-resources.rcc` — OMITTED
 
-Compiled artifacts with the same unresolved scaffold provenance as item 1.
+Compiled artifacts. Now that `playground/` ships as GPL-2.0, the same GPLv2 §3
+corresponding-source reasoning as item 2 applies to any binary built from it. The
+source and a reproducible build script are published instead; the binaries are not.
 
 ### 4. Gallery image files — NOT INCLUDED, BY DESIGN
 
@@ -105,7 +119,7 @@ without verifying redistribution rights work by work.
 
 | Excluded | Why |
 |---|---|
-| The entire private Git history, branches, PR refs, and deleted objects | Fresh history only; deleted objects included the compiled playground extension |
+| The entire private Git history, branches, PR refs, and deleted objects | Fresh history only; deleted objects included a compiled playground extension |
 | `LOG.md` (125 KB raw ledger) | Contains host names, tailnet and LAN addresses, one public WAN endpoint, Bluetooth addresses, hotspot SSID, personal document titles, and personal-workflow detail. Condensed into `docs/LAB-NOTEBOOK.md` instead |
 | `docs/state/**` (24 raw device dumps) | Raw system state: hostname, partition map, running process list, systemd unit inventory, DNS resolver, mount table |
 | `docs/00-agent-brief.md` | Founding brief; superseded, and contains personal infrastructure |
@@ -117,5 +131,5 @@ without verifying redistribution rights work by work.
 | `configs/sf-menu.sh` personal session names, `padd-agent.sh` prompt text | Rewritten to remove personal session and repository names |
 | `docs/OPERATIONS.md` §8b (phone-shortcut automation) | Documents a personal HTTP trigger service, its port, its token file path, and a tailnet address |
 | `docs/qr-login-design.md`, `docs/captive-portal-viability.md` | Describe a specific employer's captive portal and a personal OAuth workflow |
-| `docs/PLAYGROUND-API.md`, `docs/PLAYGROUND-TESTS.md` | Documentation for the held-back playground; will follow it if item 1 resolves |
+| `docs/PLAYGROUND-API.md`, `docs/PLAYGROUND-TESTS.md` | Superseded by `playground/README.md`, which documents the published component. The private versions also carry host names and internal workflow notes |
 | Personal document titles and file names in the PDF-drop examples | Replaced with generic examples |

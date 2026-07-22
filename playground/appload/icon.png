@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!--
+  PADD e-ink playground launcher icon.
+
+  Original work by Brayden Toulouse, 2026. Licensed GPL-2.0 with the rest of
+  playground/ (see playground/README.md).
+
+  NOTE ON THE FILENAME: this file is SVG despite the .png extension. The app
+  launcher loads the icon by that fixed name; the extension is the launcher's
+  convention, not a statement about the format.
+
+  This icon was drawn from scratch for the public release. It deliberately
+  replaces the icon used in private development, whose base shape carried
+  editor metadata indicating a third-party export of unverified origin.
+  Trivial geometry only: a square frame, a chevron, and an underscore.
+-->
+<svg xmlns="http://www.w3.org/2000/svg" width="200" height="200" viewBox="0 0 40 40">
+  <!-- frame -->
+  <path d="M0 0 H40 V40 H0 Z M4 4 V36 H36 V4 Z" fill="black"/>
+  <!-- chevron: > -->
+  <path d="M11.5 12 L14 9.5 L23.5 19 L14 28.5 L11.5 26 L18.5 19 Z" fill="black"/>
+  <!-- underscore: _ -->
+  <path d="M21 26 H30 V29 H21 Z" fill="black"/>
+</svg>

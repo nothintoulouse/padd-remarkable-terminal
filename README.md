@@ -83,7 +83,7 @@ sleeping the tablet, or dropping the network does not kill the session — reatt
 returns to the same screen. Full detail in
 [`docs/ARCHITECTURE.md`](docs/ARCHITECTURE.md).
 
-## Five findings other e-ink developers can reuse
+## Six findings other e-ink developers can reuse
 
 1. **The Paper Pro Move is DRM, not framebuffer.** There is no `/dev/fb*`; the panel
    is `/dev/dri/card0` behind `imx-drm` → `imx-lcdifv3-crtc` → DPI → panel. Every
@@ -115,6 +115,14 @@ returns to the same screen. Full detail in
    e-ink redraw and colour-styling problems.
    → [`docs/research/2026-07-07-multiplexer-native-stack.md`](docs/research/2026-07-07-multiplexer-native-stack.md)
 
+6. **Two QML traps specific to this platform.** `Canvas.putImageData()` *never
+   renders* — it writes the canvas but never marks the item dirty, so the panel is
+   never told to update, and it fails silently. And under Qt6, `import QtQuick 2.0` is
+   accepted but hides every property added after 2.0 at runtime, so scenes render
+   nothing while `qmllint` passes clean. Both cost a debugging session; both now have
+   standing regression scenes.
+   → [`playground/`](playground/)
+
 ## Repository map
 
 | Path | What is in it |
@@ -127,7 +135,8 @@ returns to the same screen. Full detail in
 | `docs/RECOVERY.md` | Backup and restore approach, generalized |
 | `docs/ECOSYSTEM-APPS.md` | Survey of community tooling and what applies to this device |
 | `docs/research/` | Dated research reports with cited sources |
-| `patches/` | The GPLv2 terminal patch and its change notice |
+| `playground/` | **GPL-2.0** — a hot-reloading QML/C++ e-ink test harness (18 scenes) |
+| `patches/` | **GPL-2.0** — the terminal patch and its change notice |
 | `scripts/` | Install, build, deploy, diagnostic, and content scripts |
 | `configs/` | Device and host configuration templates |
 | `art/` | Wallpaper/gallery **metadata only** — creator, source, licence |
@@ -179,8 +188,12 @@ your own machines.
   upstream tag, applies the patch in this repo, and builds in the same container
   image upstream CI uses. **This repository intentionally ships no compiled
   binary** — see [`patches/README.md`](patches/README.md) for why.
-- The playground (a QML/C++ e-ink test harness) is **not** in this repository yet;
-  its upstream scaffold provenance is unresolved. See `PROVENANCE.md`.
+- The e-ink playground (`playground/`) is published and buildable the same way. It
+  ships **no** compiled artifact either.
+- **Licensing is mixed and deliberate:** `playground/` and `patches/` are **GPL-2.0**;
+  everything else is MIT. The playground is GPL-2.0 because its build scaffold follows
+  upstream structure whose provenance could not be verified offline, so the strictest
+  applicable licence was adopted on purpose. See `LICENSE` and `playground/README.md`.
 
 ## How AI assisted
 
@@ -232,7 +245,9 @@ Concretely, the workflow that produced this repository was:
 | [Eeems-Org/remarkable.guide](https://remarkable.guide) | Community reference | — | — |
 
 Nothing from these projects is redistributed here. `patches/` contains a diff against
-rm-literm and is therefore GPL-2.0. See `NOTICE.md` and `PROVENANCE.md`.
+rm-literm and is therefore GPL-2.0; `playground/` is GPL-2.0 by deliberate conservative
+choice because its build scaffold follows XOVI / rm-appload structure whose provenance
+could not be verified. See `LICENSE`, `NOTICE.md`, and `PROVENANCE.md`.
 
 ## Media placeholder
 

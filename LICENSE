@@ -1,19 +1,40 @@
-This repository is NOT under a single blanket licence.
+This repository is NOT under a single blanket licence. Two licences apply.
 
-Default: original work in this repository (scripts, configuration, documentation,
-research notes, and curation metadata) is MIT-licensed — see `LICENSES/MIT.txt`.
+────────────────────────────────────────────────────────────────────────────
+  MIT       — everything EXCEPT the two paths listed below
+  GPL-2.0   — playground/**   and   patches/**
+────────────────────────────────────────────────────────────────────────────
 
-Exception: `patches/literm-eink-colourtable.patch` and `patches/README.md` are a
-derivative of `asivery/rm-literm`, which is licensed under the GNU General Public
-License, version 2. Those files — and anything built from them — are governed by
-`LICENSES/GPL-2.0.txt`, not by MIT.
+MIT (see `LICENSES/MIT.txt`)
+  Original work in this repository: scripts, configuration, documentation,
+  research notes, and art-curation metadata.
 
-`NOTICE.md` lists every third-party project referenced, and `PROVENANCE.md` gives a
-per-file origin, licence, and modification record, including the components that are
-deliberately held back because their provenance is unresolved. Read both before
-reusing anything here.
+GPL-2.0 (see `LICENSES/GPL-2.0.txt`)
+
+  1. `patches/` — `literm-eink-colourtable.patch` is a modification of
+     asivery/rm-literm (GPL-2.0), together with its change notice in
+     `patches/README.md`. Anything built from that patch is also GPL-2.0.
+
+  2. `playground/` — the e-ink test harness. Most of it is original work, but
+     its build scaffold follows XOVI / rm-appload structure closely comparable
+     to rm-literm's, and it could not be positively verified whether those
+     files were written from upstream documentation or adapted from upstream
+     templates. GPL-2.0 was therefore adopted **deliberately, as the strictest
+     licence that could apply**, rather than asserting MIT and hoping. See
+     `playground/README.md` for the reasoning and the per-file change notices.
+
+     This is a conservative choice, not a finding that any specific upstream
+     file was copied.
+
+If you copy code out of `playground/` or `patches/`, GPL-2.0 travels with it.
+
+`NOTICE.md` lists every third-party project referenced. `PROVENANCE.md` records
+per-file origin, licence, and modifications — including, honestly, which upstream
+identities are asserted rather than verified. Read both before reusing anything.
 
 Documentation in `docs/` describes observed behavior of third-party and vendor
 software for interoperability purposes. It contains no vendor code and is MIT.
+
+No compiled artifact is distributed in this repository, under either licence.
 
 No warranty of any kind. Modifying your device is at your own risk.

@@ -1,0 +1,10 @@
+<!--
+  Part of the PADD e-ink playground. Copyright (C) 2026 Brayden Toulouse.
+  Licensed GPL-2.0 — see ../LICENSES/GPL-2.0.txt and playground/README.md.
+  Lists this project's own QML only; not derived from any upstream file.
+-->
+<RCC>
+    <qresource>
+        <file>ui/main.qml</file>
+    </qresource>
+</RCC>

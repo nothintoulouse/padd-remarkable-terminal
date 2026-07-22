@@ -1,15 +1,23 @@
 # NOTICE
 
-This repository combines original work under the MIT licence with one file that is a
-derivative of a GPL-2.0 project. It is **not** under a single blanket licence. See
-`LICENSE`, `LICENSES/`, and `PROVENANCE.md`.
+This repository combines original work under the MIT licence with two GPL-2.0
+components. It is **not** under a single blanket licence.
+
+| Path | Licence |
+|---|---|
+| `playground/**` | **GPL-2.0** |
+| `patches/**` | **GPL-2.0** |
+| everything else | MIT |
+
+See `LICENSE`, `LICENSES/`, and `PROVENANCE.md`.
 
 ## Original work
 
 Copyright (c) 2026 Brayden Toulouse. Licensed under the MIT licence
-(`LICENSES/MIT.txt`) except where stated otherwise below.
+(`LICENSES/MIT.txt`) except for `playground/**` and `patches/**`, which are
+GPL-2.0 as described below.
 
-## GPL-2.0 component
+## GPL-2.0 component 1 — `patches/`
 
 `patches/literm-eink-colourtable.patch` is a modification of **rm-literm** by
 *asivery* (https://github.com/asivery/rm-literm), which is distributed under the GNU
@@ -23,6 +31,32 @@ GPLv2 §2(a). The patch targets upstream tag `v0.1.6`.
 one is ever distributed, it must be accompanied by the complete corresponding source
 for that exact binary, this patch, the build script, the GPL-2.0 text, and the change
 notices — per GPLv2 §3.
+
+## GPL-2.0 component 2 — `playground/`
+
+The e-ink test harness in `playground/` is licensed **GPL-2.0**
+(`LICENSES/GPL-2.0.txt`).
+
+The great majority of it — the metrics singleton, the QML shells, and all 18 test
+scenes — is original work by Brayden Toulouse. It is GPL-2.0 not because that work was
+copied from anyone, but because the component's **build scaffold** (`playground.pro`,
+`playground.xovi`, `src/xovibase.c`, `appload/manifest.json`) follows the structure
+defined by **XOVI** (https://github.com/asivery/xovi) and **rm-appload**
+(https://github.com/asivery/rm-appload), which is closely comparable to that of
+**rm-literm** (GPL-2.0).
+
+**It could not be positively verified whether those scaffold files were written from
+upstream documentation or adapted from upstream template files.** Rather than assert a
+permissive licence on an unverified basis, the strictest licence that could apply was
+adopted deliberately, with attribution and change notices.
+
+**This is a conservative default, not a finding that any specific upstream file was
+copied.** Per-file change notices required by GPLv2 §2(a) are in
+`playground/README.md` and in the header of each affected file. The per-file record,
+including what is asserted rather than verified, is in `PROVENANCE.md`.
+
+**No compiled artifact built from `playground/` is distributed in this repository.**
+The same GPLv2 §3 reasoning applies as for the terminal patch.
 
 ## Third-party projects referenced but not redistributed
 
