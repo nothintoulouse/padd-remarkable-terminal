@@ -78,7 +78,7 @@ Two gotchas the installer handles for you:
 
 ## Persistence
 
-Add to `/home/root/padd/setup.sh` (canonical: `configs/padd-setup.sh`) so it survives
+Add to `/home/root/padd/setup.sh` (canonical: `configs/device-setup.sh`) so it survives
 reboot and the `/etc` wipe:
 
 ```sh

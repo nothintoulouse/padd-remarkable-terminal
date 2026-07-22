@@ -135,4 +135,4 @@ Claude Code — agent view / background sessions: https://code.claude.com/docs/e
 tmux DEC-2026 relay (PR #4744): https://github.com/tmux/tmux/pull/4744 · sync spec: https://gist.github.com/christianparpart/d8a62cc1ab659194337d73e399004036
 abduco: https://github.com/martanne/abduco · Zellij SSH sync bug: https://github.com/zellij-org/zellij/issues/4693 · Kitty no-persistence: https://github.com/kovidgoyal/kitty/issues/9318 · Warp: https://github.com/warpdotdev/Warp/issues/2106 · Blink mosh: https://docs.blink.sh/advanced/advanced-mosh
 Named tools: latch https://github.com/unixshells/latch · herdr https://github.com/ogulcancelik/herdr · NTM https://github.com/Dicklesworthstone/ntm · cmux https://github.com/manaflow-ai/cmux
-mosh: https://mosh.org/ · Repo cross-refs: `LOG.md` (no-TUN, literm patch), `docs/STACK-ARCHITECTURE.md` (the layer count + `1;2c` leak).
+mosh: https://mosh.org/ · Repo cross-refs: `docs/LAB-NOTEBOOK.md` (no-TUN, literm patch), `docs/ARCHITECTURE.md` (the layer count + `1;2c` leak).

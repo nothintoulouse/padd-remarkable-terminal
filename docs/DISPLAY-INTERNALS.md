@@ -88,7 +88,7 @@ There are **two distinct paths** on this device. Know which one your app uses.
 
 ### Path 1 — XOVI-injected QtQuick apps → `swapBuffers` (this is literm)
 
-`literm.so` is a XOVI extension injected **into xochitl's own process** (`LOG.md`
+`literm.so` is a XOVI extension injected **into xochitl's own process** (`docs/LAB-NOTEBOOK.md`
 Phase 4), so it renders through xochitl's in-process `libqsgepaper`. The
 reverse-engineered per-update call — by **asivery**, author of our exact stack —
 is the real lever:
@@ -130,7 +130,7 @@ screen mode). **[VERIFY]** what literm currently passes — open question, Part 
 
 External AppLoad apps (not injected into xochitl) render to a **virtual framebuffer**
 via `qtfb-shim.so` (`LD_PRELOAD`). These env knobs are **CONFIRMED present on-device**
-by `strings` in `LOG.md` Phase 3 — the research run missed them, but they are the
+by `strings` in `docs/LAB-NOTEBOOK.md` Phase 3 — the research run missed them, but they are the
 real control surface for this path:
 
 - `QTFB_SHIM_MODE` — pixel/refresh mode (e.g. `N_RGB565`)
@@ -160,7 +160,7 @@ the full `QTFB_SHIM_MODE` value set and whether a mono mode exists.
   flags)` signature and `EPContentType{Mono,Color}`.
 - **Medium / RE-derived:** `EPScreenMode` tier names (`Quality3/5`), the exact
   quality→waveform mapping, the "calm terminal recipe."
-- **CONFIRMED on our device (from `LOG.md`, stronger than the web research):**
+- **CONFIRMED on our device (from `docs/LAB-NOTEBOOK.md`, stronger than the web research):**
   i.MX93/`chiappa`; the `qtfb-shim` env contract; literm injecting into xochitl;
   KOReader as an external qtfb app.
 - **REFUTED — do not reintroduce these (failed verification):**
@@ -177,7 +177,7 @@ These are the things to actually test on PADD to upgrade ASSUMED → CONFIRMED:
 
 1. **Does `/dev/fb0` exist on the Move?** `ls -l /dev/fb*` over SSH. Settles whether
    any `rm2fb`-class tool (screen streamers, reSnap) has a prayer. (Tracks
-   `docs/APPS.md` screen-view 🟡 items.)
+   `docs/ECOSYSTEM-APPS.md` screen-view 🟡 items.)
 2. **What does literm pass to `swapBuffers`?** Inspect `literm.so` / `epfb-re` symbols
    and, if feasible, snoop the call — does it already declare `Mono`, or `Color`?
    This decides whether the gray-text fix needs a literm rebuild or just config.
@@ -204,7 +204,7 @@ were run via `remote host → USB-attached laptop → `root@10.11.99.1` (device)
   `[drm] Initialized imx-drm 1.0.0 for display-subsystem on minor 0`.
 - **Consequence (now hard fact):** every `rm2fb` / `/dev/fb0` / `mxcfb`-based tool —
   screen streamers (reStream, rMview, goMarkableStream), reSnap — **cannot work
-  unmodified** on the Move. This closes `docs/APPS.md`'s screen-view 🟡 items as
+  unmodified** on the Move. This closes `docs/ECOSYSTEM-APPS.md`'s screen-view 🟡 items as
   "blocked, needs a DRM-aware path." Tracks open-question Q1 → **answered: no fb0.**
 
 ### CONFIRMED — `libqsgepaper.so` is the real control surface (and it's per-rectangle)
@@ -317,7 +317,7 @@ test = a literm reload):**
 - the `Mode` enum's QML spelling (`ScreenModeItem.Mono` vs `EPScreenMode.Mono`)
 
 Evidence: `strings` of the two binaries, captured 2026-06-24 from the remote host over the
-tailnet (`ssh root@padd`). See `LOG.md` same-date CONFIRMED entry.
+tailnet (`ssh root@padd`). See `docs/LAB-NOTEBOOK.md` same-date CONFIRMED entry.
 
 ### On-device attempt (2026-06-24) — qmldiff route did NOT bite
 Deployed a minimal `.qmd` (`AFFECT /literm/qml/mobile/Main.qml` → `IMPORT

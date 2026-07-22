@@ -131,7 +131,7 @@ concluded that typing wants fast-binary and settled content wants greyscale — 
 "coalesce redraws, then settle" instinct in DISPLAY-INTERNALS.md:189 (~4-8 Hz target), but with the
 mode-switch made explicit rather than just rate-limiting.
 
-It also reframes LOG.md:89 — your *"definitely darker but not as dark as the split-second true-black
+It also reframes docs/LAB-NOTEBOOK.md:89 — your *"definitely darker but not as dark as the split-second true-black
 on full refresh"* is precisely the fast-mode-vs-settled-mode distinction Modos handles with
 idle-promotion. That symptom has a named solution shape now.
 

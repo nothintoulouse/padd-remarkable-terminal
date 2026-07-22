@@ -13,7 +13,7 @@ sh scripts/pg-sync-scenes.sh                       # stream to device (size-diff
 ```
 
 Images are **gitignored** (multiple GB, and we don't redistribute museum scans).
-`playground/assets/gallery.json` **is** committed: it records every work's provenance,
+the playground (not published — see `PROVENANCE.md`) **is** committed: it records every work's provenance,
 licence, credit, source URL, and e-ink score. The gallery is reproducible from the scripts.
 
 ## Using it on device

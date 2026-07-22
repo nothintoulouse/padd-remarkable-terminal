@@ -4,14 +4,14 @@ Everything about how a key on the Keys-To-Go 2 becomes a byte in Claude Code:
 what the keyboard sends on the wire, how the kernel, Qt, and literm transform it,
 why `` ` `` `~` `^` and the iPad function row behave the way they do, and exactly
 what to capture on-device to close the remaining gaps. This is the **input**
-companion to `docs/DISPLAY-INTERNALS.md` (display) and `docs/STACK-ARCHITECTURE.md`
+companion to `docs/DISPLAY-INTERNALS.md` (display) and `docs/ARCHITECTURE.md`
 (shell→ssh→tmux→claude). The transport/tmux half of the keystroke path lives in
 STACK-ARCHITECTURE Part E; this doc owns keyboard → literm-PTY.
 
 > **Status & provenance.** Web/source claims were verified against the Linux
 > 6.12 kernel source, Qt5 qtbase source, Logitech docs, and the BlueZ/HID specs
-> (cited inline). On-device facts come from `LOG.md` (Phase 5 + the issue-#7
-> evtest capture) and `docs/state/2026-06-23-143530/`. **The full in-situ capture
+> (cited inline). On-device facts come from `docs/LAB-NOTEBOOK.md` (Phase 5 + the issue-#7
+> evtest capture) and the device-state capture (private). **The full in-situ capture
 > — the HID report descriptor + an `evtest` sweep of every special key in both
 > Easy-Switch modes — is DEFERRED by request** (it needs xochitl stopped to drop
 > its evdev grab; disruptive). Part I is the capture plan for that session.
@@ -25,7 +25,7 @@ STACK-ARCHITECTURE Part E; this doc owns keyboard → literm-PTY.
 **Identity (CONFIRMED on-device + product docs):** BLE HID keyboard, USB-style
 **VID `0x046D` (Logitech) / PID `0xB38D`**, Bluetooth bus `0x0005`, modalias
 `input:b0005v046DpB38D…`. BD address **`AA:BB:CC:DD:EE:FF`**, paired/bonded/
-trusted, HID service `0x1812`, LE passkey-entry pairing (LOG.md Phase 5). evdev
+trusted, HID service `0x1812`, LE passkey-entry pairing (docs/LAB-NOTEBOOK.md Phase 5). evdev
 nodes: **`event4` = "Keys-To-Go 2 Keyboard"** (the keyboard collection) plus
 **`event5`/`event6` = media** (the consumer collection surfaces as separate
 nodes — see Part B).
@@ -72,7 +72,7 @@ DBs, kernel hwdb, forums, GitHub. The descriptor must be captured locally
 The device's kernel is **Linux `6.12.20+git-imx93-chiappa`** (NOT 5.4 — see
 Part G correction), aarch64. The BT side of the NXP IW612 combo chip is driven
 by **`btnxpuart`** (mainline since kernel 6.4, so present here; blacklisted by
-default, `modprobe`d by `setup.sh` — LOG.md Phase 5/7). For **BLE / HID-over-GATT
+default, `modprobe`d by `setup.sh` — docs/LAB-NOTEBOOK.md Phase 5/7). For **BLE / HID-over-GATT
 there is no `hidp` module**; the HID transport runs in userspace inside
 `bluetoothd`'s HoG plugin and injects through `/dev/uhid`:
 
@@ -124,7 +124,7 @@ modifiers, F-keys, arrows, and Ctrl+letter — the app generates the control cha
 itself).
 ([qtbase qevdevkeyboardhandler.cpp](https://code.qt.io/cgit/qt/qtbase.git/tree/src/platformsupport/input/evdevkeyboard/qevdevkeyboardhandler.cpp).)
 
-**The corrected root cause of the dropped backtick** (this supersedes LOG.md's
+**The corrected root cause of the dropped backtick** (this supersedes docs/LAB-NOTEBOOK.md's
 "Qt's keymap lacks KEY_GRAVE"): Qt5's *built-in default* keymap **does** contain
 `KEY_GRAVE(41) → grave / asciitilde` (verified in qtbase 5.12 & 5.15
 `qevdevkeyboard_defaultmap_p.h`). So a vanilla Qt app would type `` ` `` fine.
@@ -196,7 +196,7 @@ newline in Claude Code** because literm sends `LF (0x0A)` = Claude's universal
 
 The keyboard feeds the **same Qt layer** (Part C) to both stock text fields and
 literm; they diverge only *after* the `QKeyEvent`. This splits the issue-#7 keys
-into two distinct bugs (LOG.md, on-device tested):
+into two distinct bugs (docs/LAB-NOTEBOOK.md, on-device tested):
 
 | Key | Stock xochitl | literm | Diagnosis |
 |---|---|---|---|
@@ -269,11 +269,11 @@ the Mac and iPad modes (Part I).
    Linux *distro* version; `uname -a` = `6.12.20+git-imx93-chiappa`. Earlier
    input analysis seeded with "5.4" wrongly concluded several function keys
    "produce nothing because the keycode doesn't exist" — on 6.12 those keycodes
-   *and* their `hid-input.c` mappings exist (Part F). — `docs/state/.../uname.txt`
+   *and* their `hid-input.c` mappings exist (Part F). — the device-state capture (private)
 2. **Backtick cause tightened** (Part C): not "Qt lacks KEY_GRAVE" but
    "reMarkable's `.qmap` replaces Qt's (complete) default and drops keycode 41."
    Same fix family, sharper diagnosis + a concrete on-device check. Update
-   LOG.md:43/83, OPERATIONS.md §3.
+   docs/LAB-NOTEBOOK.md:43/83, OPERATIONS.md §3.
 3. **Globe is Consumer 0x29D (confirmed)** → `KEY_KBD_LAYOUT_NEXT(584)`, matching
    the LOG scancode `c029d`. No Apple-vendor-page ambiguity for this unit.
 
@@ -351,4 +351,4 @@ Design now, execute on-device. A keystroke→byte harness, two levels:
 - udev hwdb (60-keyboard.hwdb / format): https://github.com/systemd/systemd/blob/main/hwdb.d/60-keyboard.hwdb · https://wiki.archlinux.org/title/Map_scancodes_to_keycodes
 - rm-literm source: `/private/tmp/rm-literm` (terminal.cpp / ptyiface.cpp / keyloader.cpp) — github.com/asivery/rm-literm · issue #7: https://github.com/asivery/rm-literm/issues/7
 - Logitech Keys-To-Go 2 (Apple) docs: https://www.logitech.com/en-us/products/tablet-keyboards/keys-to-go2-apple.html
-- On-device: `LOG.md` Phase 5 + issue-#7 evtest entry; `docs/state/2026-06-23-143530/`
+- On-device: `docs/LAB-NOTEBOOK.md` Phase 5 + issue-#7 evtest entry; the device-state capture (private)

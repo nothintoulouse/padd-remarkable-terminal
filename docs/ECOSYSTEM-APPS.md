@@ -20,7 +20,7 @@ e-ink reader/notebook + a docked offline terminal**, on a **frozen 3.24.2.0 Move
    whose transport *is* the cloud (rmapi, pdf2remarkable, rmfakecloud clients) fights
    the freeze. Prefer SSH, the USB web interface, or P2P.
 3. **Install it our way.** We run **manual XOVI/AppLoad with pinned versions**
-   (AppLoad v0.4.2 for the 3.24 hash window — see `LOG.md` Phase 2). Many community
+   (AppLoad v0.4.2 for the 3.24 hash window — see `docs/LAB-NOTEBOOK.md` Phase 2). Many community
    installers (incl. the Syncthing one) bootstrap via **Vellum** and pull the
    *latest* AppLoad — which crash-loops 3.24 (the v0.5.x lesson). **Never run an
    app's auto-installer blind; extract the app payload and drop it into AppLoad
@@ -42,7 +42,7 @@ you stand up **rmfakecloud** on the remote host — possible, but heavy; not rec
 
 ## Status legend
 
-- ✅ **on device** — installed and confirmed (see `LOG.md`)
+- ✅ **on device** — installed and confirmed (see `docs/LAB-NOTEBOOK.md`)
 - 🟡 **candidate** — fits the mission + plausibly Move-compatible, **needs on-device
   verification** before trusting (the repo's CONFIRMED-vs-ASSUMED rule applies)
 - 🔴 **avoid / blocked** — incompatible with Move, or cloud-dependent (fights the freeze)
@@ -53,14 +53,14 @@ you stand up **rmfakecloud** on the remote host — possible, but heavy; not rec
 
 | Tool | Status | Why it matters | Verify / notes |
 |---|---|---|---|
-| **KOReader** ([url](https://github.com/koreader/koreader)) | ✅ on device | PDF/EPUB/DjVu reader via AppLoad; mission win #1 | v2026.03, pinned-shim install — `LOG.md` Phase 3 |
+| **KOReader** ([url](https://github.com/koreader/koreader)) | ✅ on device | PDF/EPUB/DjVu reader via AppLoad; mission win #1 | v2026.03, pinned-shim install — `docs/LAB-NOTEBOOK.md` Phase 3 |
 | Stock xochitl | ✅ on device | Handwritten notes / PDF markup — **untouched, non-negotiable** | Constraint #1 |
 
 ## Terminal / remote (the work side)
 
 | Tool | Status | Why it matters | Verify / notes |
 |---|---|---|---|
-| **rm-literm** ([url](https://github.com/asivery/rm-literm)) | ✅ on device | The terminal viewport → tmux `move` → Claude Code | `LOG.md` Phase 4–6 |
+| **rm-literm** ([url](https://github.com/asivery/rm-literm)) | ✅ on device | The terminal viewport → tmux `move` → Claude Code | `docs/LAB-NOTEBOOK.md` Phase 4–6 |
 | **remarkable-ssh / remt / rmtree** | 🟡 candidate | small on-device CLI niceties | Entware-dependent; low priority |
 
 ## File transfer & sync
@@ -78,7 +78,7 @@ you stand up **rmfakecloud** on the remote host — possible, but heavy; not rec
 
 | Tool | Status | Why it matters | Verify / notes |
 |---|---|---|---|
-| Phase-0 state capture | ✅ on device | `docs/state/…` + `docs/recovery-restore.md` — our baseline restore path | Already have it |
+| Phase-0 state capture | ✅ on device | the device-state capture (private) + `docs/RECOVERY.md` — our baseline restore path | Already have it |
 | **RCU — reMarkable Connection Utility** ([url](http://www.davisr.me/projects/rcu/)) | 🟡 candidate | offline host-side **full backups, screenshots, templates, firmware** mgmt | Paid; verify Move/3.24 support before relying |
 | **reManager** ([url](https://github.com/rmitchellscott/reManager)) | 🟡 candidate | Linux/Mac/Win mod manager (Vellum-based) | Vellum caveat (filter #3) |
 
@@ -129,6 +129,6 @@ you stand up **rmfakecloud** on the remote host — possible, but heavy; not rec
 ## How to add to this kbase
 
 When you trial a tool: move it ✅ only after it's confirmed on the Move, add a
-matching `LOG.md` CONFIRMED line with the evidence, and write the install runbook to
+matching `docs/LAB-NOTEBOOK.md` CONFIRMED line with the evidence, and write the install runbook to
 `scripts/`. Until then it stays 🟡. Cite the source URL. Keep the three filters above
 as the gate — most of awesome-reMarkable fails at least one of them for this build.
